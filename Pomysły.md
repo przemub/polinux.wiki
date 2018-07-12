@@ -8,9 +8,16 @@ Na razie możemy się pobawić w wymyślanie terminów :)
 * init - wstępniak
 * processor, CPU - jednostka obliczeniowa
 * stack trace - ślad stosu
+* scheduler - planista
+* i/o scheduler - planista zasobów we/wy
+* noop - [planista] bezoperacyjny
+* deadline - [planista] terminowy
+* cfq - [planista] w pełni sprawiedliwy (wps)
+* overcommit - przeangażowanie
 
 ## Propozycje terminów
 * sudo - szef
+* url - odnośnik witryny sieci Web
 * *tu dodawaj propozycje*
 
 ## Inne propozycje

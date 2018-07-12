@@ -10,6 +10,7 @@ Na razie możemy się pobawić w wymyślanie terminów :)
 * stack trace - ślad stosu
 
 ## Propozycje terminów
+* sudo - szef
 * *tu dodawaj propozycje*
 
 ## Inne propozycje

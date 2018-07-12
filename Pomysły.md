@@ -9,5 +9,8 @@ Na razie możemy się pobawić w wymyślanie terminów :)
 * processor, CPU - jednostka obliczeniowa
 * stack trace - ślad stosu
 
-## Propozycje
+## Propozycje terminów
+* *tu dodawaj propozycje*
+
+## Inne propozycje
 * *tu dodawaj propozycje*

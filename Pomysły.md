@@ -18,6 +18,8 @@ Na razie możemy się pobawić w wymyślanie terminów :)
 ## Propozycje terminów
 * sudo - szef
 * url - odnośnik witryny sieci Web
+* sanity check - test poczytalności
+* handler - agent
 * *tu dodawaj propozycje*
 
 ## Inne propozycje

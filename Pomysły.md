@@ -23,4 +23,5 @@ Na razie możemy się pobawić w wymyślanie terminów :)
 * *tu dodawaj propozycje*
 
 ## Inne propozycje
+* spolszczone terminy gita przy pracy z repozytorium, np.: _zatwierdzenie_, _połączenie_, _gałęzie_ i _rozwidlenia_, _prośba o wrepowzięcie_
 * *tu dodawaj propozycje*

@@ -1,3 +1,6 @@
+**Przejdź do https://polinux.pl/index.php/S%c5%82ownictwo**
+
+# Archiwum
 Witaj na wiki!
 
 Na razie możemy się pobawić w wymyślanie terminów :)

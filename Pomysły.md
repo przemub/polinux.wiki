@@ -14,6 +14,9 @@ Na razie możemy się pobawić w wymyślanie terminów :)
 * deadline - [planista] terminowy
 * cfq - [planista] w pełni sprawiedliwy (wps)
 * overcommit - przeangażowanie
+* RIP - wskaźnik rozkazu
+* relocation range - zakres przemiejscowienia
+* tainted - splugawiony
 
 ## Propozycje terminów
 * sudo - szef

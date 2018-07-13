@@ -20,6 +20,8 @@ Na razie możemy się pobawić w wymyślanie terminów :)
 * url - odnośnik witryny sieci Web
 * sanity check - test poczytalności
 * handler - agent
+* root - korzeń
+* echo - krzyk
 * *tu dodawaj propozycje*
 
 ## Inne propozycje
